@@ -10,7 +10,7 @@ terraform {
     resource_group_name  = "rg-prabha"
     storage_account_name = "krishnastg567"
     container_name       = "tfstate"
-    key                  = "prod.terraform.tfstate"
+    key                  = "dev.terraform.tfstate"
   }
 
 }
