@@ -7,12 +7,4 @@ rgs = {
       environment = "Dev"
     }
   }
-   "rg2" = {
-    name       = "rg-rama"
-    location   = "Central India"
-    managed_by = "terraform"
-    tags = {
-      environment = "Dev"
-    }
-  }
 }
